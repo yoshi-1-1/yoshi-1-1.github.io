@@ -28,9 +28,9 @@ const SITE_LINKS = {
   github: "https://github.com/yoshi-1-1",
   wildfireAlert: "https://github.com/yoshi-1-1/wildfire-alert",
   bousaiTechRadar: "https://github.com/yoshi-1-1/bousai-tech-radar",
-  qiita: "#", // 例: "https://qiita.com/yoshi-1-1"
+  qiita: "https://qiita.com/YOSHI119",
   note: "https://note.com/9good9",
-  x: "#"      // 例: "https://x.com/your_handle"
+  x: "https://x.com/Fighting_Disast"
 };
 ```
 
