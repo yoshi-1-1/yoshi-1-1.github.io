@@ -1,6 +1,6 @@
 # yoshi-1-1.github.io
 
-Yoshitaka Machida (`@yoshi-1-1`) の個人ポートフォリオサイトです。  
+(`@yoshi-1-1`) の個人ポートフォリオサイトです。  
 GitHub Pages（`https://yoshi-1-1.github.io/`）のルートディレクトリ（`/`）からビルド手順なしで直接配信できる、1ページ完結の静的サイトとして設計しています。
 
 ## 設計方針（Subtractive Design / 引き算の設計）
